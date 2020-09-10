@@ -1,0 +1,394 @@
+__group__,ticket,summary,status,priority,resolution,type,owner,created,modified,_reporter
+2.0 Alpha,380,metadata dtb:uid versus dc:Identifier at export time (Pipeline validation issues),new,major,,defect,marisa-demeglio,2010-05-17T12:00:56Z,2010-05-19T23:40:40Z,daniel-weck
+2.0 Alpha,390,entire waveform should not be selected after record/add audio,new,minor,,enhancement,daniel-weck,2010-06-15T11:20:39Z,2010-06-15T11:20:39Z,daniel-weck
+2.0,56,implement a special waveform display mode with full document duration,assigned,major,,enhancement,daniel-weck,2009-05-05T10:40:22Z,2010-03-05T15:47:31Z,daniel-weck
+2.0,132,metadata editor: allow custom metadata,assigned,major,,enhancement,marisa-demeglio,2009-09-25T03:12:41Z,2010-04-08T01:04:59Z,marisa-demeglio
+2.0,178,search plugin and global framework,new,major,,task,tom-mcartney,2010-03-04T02:36:55Z,2010-04-08T23:14:13Z,daniel-weck
+2.0,208,Windows UI conflict with the use of SPACE bar as a keyboard shortcut,new,major,,enhancement,daniel-weck,2010-03-04T18:40:06Z,2010-04-29T16:04:47Z,daniel-weck
+2.0,304,metadata: language code validation,assigned,major,,enhancement,marisa-demeglio,2010-04-14T07:05:54Z,2010-04-18T18:53:29Z,marisa-demeglio
+2.0,322,test: application update not happening with each launch,new,major,,defect,daniel-weck,2010-04-23T02:51:33Z,2010-04-23T16:40:38Z,marisa-demeglio
+2.0,326,test: networked drives do not work,new,major,,defect,,2010-04-23T18:19:05Z,2010-04-28T12:56:11Z,marisa-demeglio
+2.0,328,validation issue: diffierent dtbook versions,new,major,,defect,,2010-04-24T02:38:09Z,2010-04-28T12:54:55Z,marisa-demeglio
+2.0,358,"validator aggregator: ""select one"" message",new,major,,defect,marisa-demeglio,2010-04-30T20:58:51Z,2010-05-21T13:51:55Z,marisa-demeglio
+2.0,361,multiple clipboard / asset shelf feature,assigned,major,,task,daniel-weck,2010-05-02T17:58:22Z,2010-05-02T18:01:51Z,daniel-weck
+2.0,372,"Export DAISY 2.02, Pipeline-Light ?",new,major,,task,daniel-weck,2010-05-12T11:17:07Z,2010-05-12T11:17:07Z,daniel-weck
+2.0,373,"Mark time points during live recording, build EDL (Edit Decision List) for post-processing",new,major,,task,daniel-weck,2010-05-12T11:18:12Z,2010-05-12T11:18:12Z,daniel-weck
+2.0,378,Improved text editing workflow/user-interface,new,major,,enhancement,daniel-weck,2010-05-14T12:14:08Z,2010-05-14T12:14:08Z,daniel-weck
+2.0,381,"Navigation on double click on a heading on TOC view is not correct occasionally, while autoplay is on.",new,major,,defect,daniel-weck,2010-05-18T12:06:28Z,2010-05-18T14:38:35Z,chhavi-negi
+2.0,388,"support for multiple screens, detached window for text narration view",new,major,,task,daniel-weck,2010-06-02T21:11:43Z,2010-06-02T21:11:43Z,daniel-weck
+2.0,389,DTBook / XML sentence detection for breaking-down large paragraphs of text,new,major,,task,daniel-weck,2010-06-08T09:02:15Z,2010-06-08T09:21:59Z,daniel-weck
+2.0,391,Portable settings (USB memory stick application),new,major,,enhancement,daniel-weck,2011-01-10T14:37:07Z,2011-01-10T14:37:07Z,daniel-weck
+2.0,41,Sample XUK content (help file / quick-start guide ?),assigned,minor,,task,daniel-weck,2009-04-02T10:14:15Z,2010-04-29T22:35:30Z,daniel-weck
+2.0,119,show duration of selection in waveform display (overlay),assigned,minor,,enhancement,daniel-weck,2009-08-19T20:48:41Z,2010-04-06T22:53:57Z,daniel-weck
+2.0,123,Input/Output Devices combo box: no screen-reader feedback on UP/DOWN_ARROW,assigned,minor,,enhancement,daniel-weck,2009-09-06T16:21:55Z,2010-03-03T16:00:13Z,daniel-weck
+2.0,127,make waveform loading progress bar invisible to screen-reader,assigned,minor,,enhancement,daniel-weck,2009-09-06T17:31:56Z,2010-03-03T16:00:05Z,daniel-weck
+2.0,220,Make the MP3 encoder (export-time) the realization of an extension point,new,minor,,enhancement,daniel-weck,2010-03-08T11:49:10Z,2010-03-08T11:49:10Z,daniel-weck
+2.0,222,Plugin development: template project (csproj),new,minor,,task,daniel-weck,2010-03-08T12:04:07Z,2010-03-08T12:04:07Z,daniel-weck
+2.0,229,"audio selection: grow, expand, move left/right, adjust left/right",new,minor,,enhancement,daniel-weck,2010-03-11T11:38:31Z,2010-03-11T11:38:31Z,daniel-weck
+2.0,266,Import/Export of TreeNode IsMarked attribute (custom NCX NavList?),new,minor,,enhancement,daniel-weck,2010-04-06T01:17:48Z,2010-05-10T13:35:27Z,daniel-weck
+2.0,280,validation tree node template relocation,assigned,minor,,enhancement,marisa-demeglio,2010-04-08T01:37:11Z,2010-05-10T18:41:39Z,marisa-demeglio
+2.0,299,heading-level navigation (previous/next),new,minor,,enhancement,daniel-weck,2010-04-12T15:10:30Z,2010-04-29T21:53:29Z,daniel-weck
+2.0,311,ClickOnce file extension association should open project at app startup AND when already started,new,minor,,enhancement,daniel-weck,2010-04-18T18:13:38Z,2010-04-18T23:43:23Z,daniel-weck
+2.0,314,"ClickOnce deployment files need to be in main Tobi.csproj, which breaks encapsulation",new,minor,,enhancement,daniel-weck,2010-04-19T14:13:41Z,2010-04-19T14:13:41Z,daniel-weck
+2.0,340,combo box colors speak the class name in Tobi.Common namespace,new,minor,,enhancement,daniel-weck,2010-04-28T12:45:27Z,2010-04-28T16:23:17Z,daniel-weck
+2.0,346,metadata editor commit transaction with only added empty items should not set dirty flag,new,minor,,enhancement,marisa-demeglio,2010-04-28T23:44:08Z,2010-04-28T23:44:08Z,daniel-weck
+2.0,366,Change log should be shown to user at ClickOnce update dialog prompt,new,minor,,enhancement,daniel-weck,2010-05-05T12:21:51Z,2010-05-05T12:21:51Z,daniel-weck
+2.0,367,Application preferences / user settings: groups in dialog list,new,minor,,enhancement,daniel-weck,2010-05-10T09:47:01Z,2010-05-10T09:47:01Z,daniel-weck
+2.0,375,Text editor: enable support for images ALT attribute.,new,minor,,enhancement,daniel-weck,2010-05-13T09:26:18Z,2010-05-13T09:26:18Z,daniel-weck
+2.0,392,auto-save at regular intervals,new,minor,,task,daniel-weck,2011-03-17T19:37:06Z,2011-03-17T19:37:06Z,daniel-weck
+2.0,78,"add a ""goto/jump-to time"" command in the waveform display",assigned,trivial,,enhancement,daniel-weck,2009-05-08T18:15:09Z,2010-04-06T22:53:21Z,daniel-weck
+2.0,191,help online link to community user manual,new,trivial,,task,daniel-weck,2010-03-04T12:21:10Z,2010-05-17T12:00:20Z,daniel-weck
+2.0,219,"""book summary"" popup window",new,trivial,,task,daniel-weck,2010-03-08T11:39:15Z,2010-04-08T08:58:41Z,daniel-weck
+2.0,223,TTS support,new,trivial,,task,avneesh-singh,2010-03-08T12:52:14Z,2010-05-17T16:01:20Z,daniel-weck
+2.0,251,"No Limit to minimize and maximize audio pane, Document pane and TOC view .",assigned,trivial,,defect,daniel-weck,2010-03-30T06:29:10Z,2010-04-29T16:05:59Z,rachana-singh
+2.0,267,Windows 7 system integration,new,trivial,,enhancement,daniel-weck,2010-04-06T13:22:22Z,2010-04-21T10:21:14Z,daniel-weck
+2.0,287,using ENTER on nodes of tree view generates multiple events (one for each depth level),new,trivial,,enhancement,daniel-weck,2010-04-08T22:34:37Z,2010-04-08T22:34:37Z,daniel-weck
+2.0,309,missing audio shouldn't report for TEXT only TreeNodes,new,trivial,,enhancement,daniel-weck,2010-04-18T15:08:51Z,2010-04-29T22:42:39Z,daniel-weck
+2.0,377,Minimal support for structure editing,new,trivial,,task,daniel-weck,2010-05-14T12:13:16Z,2010-05-14T12:13:16Z,daniel-weck
+2.0,317,mouse-click on FlowDocument does not preserve top TreeNode selection in some cases,closed,trivial,fixed,enhancement,daniel-weck,2010-04-20T19:39:50Z,2010-05-17T11:55:33Z,daniel-weck
+2.0,224,Minimal suppor for structure and text editing,closed,minor,duplicate,task,marisa-demeglio,2010-03-08T12:52:39Z,2010-05-14T12:13:26Z,daniel-weck
+2.0,243,"audio device detection (added, removed)",closed,minor,fixed,enhancement,daniel-weck,2010-03-22T14:32:40Z,2010-05-12T19:44:13Z,daniel-weck
+2.0,179,FlowDocument capture TAB navigation for Hyperlink,closed,minor,invalid,enhancement,daniel-weck,2010-03-04T05:21:16Z,2010-05-12T19:42:36Z,daniel-weck
+2.0,221,Application preferences: support for arbitrary enumerations,closed,minor,fixed,enhancement,daniel-weck,2010-03-08T11:53:29Z,2010-04-29T16:15:19Z,daniel-weck
+2.0,284,Application preferences: set as default button for each list item,closed,trivial,fixed,enhancement,daniel-weck,2010-04-08T07:48:11Z,2010-04-21T11:00:31Z,daniel-weck
+2.0,214,file association (.xuk or .tobi ?),closed,minor,duplicate,enhancement,daniel-weck,2010-03-05T08:32:42Z,2010-04-18T18:18:29Z,daniel-weck
+2.0,292,migrate to .NET 4 (text and other performance improvements),closed,major,fixed,enhancement,daniel-weck,2010-04-11T19:56:45Z,2010-04-18T18:18:21Z,daniel-weck
+2.0,258,noteref annoref only navigable using mouse !,closed,major,worksforme,enhancement,daniel-weck,2010-04-01T02:19:42Z,2010-04-01T02:30:14Z,daniel-weck
+2.0,126,Cure the CurrentTreeNode/SubTreeNode inconsistencies across views,closed,minor,fixed,enhancement,daniel-weck,2009-09-06T17:29:45Z,2010-03-10T23:54:24Z,daniel-weck
+2.0,107,serialize built-in commands into XUK,closed,major,invalid,enhancement,daniel-weck,2009-07-12T17:59:07Z,2010-03-03T16:04:20Z,daniel-weck
+1.0,384,"Validation dialog doesn't resize properly, needs vertical scrollbar for main content",closed,major,fixed,defect,daniel-weck,2010-05-23T07:00:30Z,2010-05-24T22:37:50Z,daniel-weck
+1.0,383,audio settings dialog looks crooked (pull down lists / combo boxes),closed,major,fixed,defect,daniel-weck,2010-05-23T06:39:22Z,2010-05-24T22:27:13Z,daniel-weck
+1.0,382,autoplay and text-only checkboxes should display keyboard shortcut tooltip,closed,major,fixed,enhancement,daniel-weck,2010-05-19T21:52:29Z,2010-05-21T13:50:27Z,daniel-weck
+1.0,307,metadata import and editor testing,closed,blocker,fixed,defect,,2010-04-16T07:56:35Z,2010-05-20T01:54:36Z,marisa-demeglio
+1.0,376,Data cleanup localization !,closed,critical,fixed,defect,daniel-weck,2010-05-13T17:14:18Z,2010-05-13T23:32:39Z,daniel-weck
+1.0,210,progress bar for when inserting wav/mp3 file that gets resampled/decoded,closed,minor,fixed,enhancement,daniel-weck,2010-03-04T22:46:38Z,2010-05-13T17:14:31Z,daniel-weck
+1.0,370,"auto punch in/out recording based on audio selection, with playback preview",closed,major,fixed,enhancement,daniel-weck,2010-05-12T07:50:10Z,2010-05-12T16:00:21Z,daniel-weck
+1.0,368,Audio waveform: text doesn't get clipped => overflow to next chunk and ultimately peak meter,closed,critical,fixed,defect,daniel-weck,2010-05-10T11:00:13Z,2010-05-12T11:07:11Z,daniel-weck
+1.0,369,Sampling rate choice at export,closed,critical,fixed,enhancement,daniel-weck,2010-05-12T07:23:58Z,2010-05-12T11:07:05Z,daniel-weck
+1.0,306,Metadata editor: content text enhancement,closed,minor,fixed,enhancement,marisa-demeglio,2010-04-15T04:24:01Z,2010-05-07T23:19:07Z,marisa-demeglio
+1.0,331,The tab/display order in metadata needs to be reordered,closed,minor,wontfix,enhancement,marisa-demeglio,2010-04-26T08:58:03Z,2010-05-07T23:14:50Z,chhavi-negi
+1.0,356,metadata dialog: check row item accessibility,closed,major,fixed,defect,marisa-demeglio,2010-04-30T20:55:03Z,2010-05-07T23:10:15Z,marisa-demeglio
+1.0,360,content document validator: accessible flow document,closed,major,fixed,defect,marisa-demeglio,2010-04-30T21:02:32Z,2010-05-07T23:07:42Z,marisa-demeglio
+1.0,329,content validation dialog: want scrolling on a particular control,closed,major,fixed,defect,marisa-demeglio,2010-04-24T02:41:33Z,2010-05-07T22:59:01Z,marisa-demeglio
+1.0,357,validation dialogs: use fewer text blocks/boxes,closed,major,fixed,defect,marisa-demeglio,2010-04-30T20:56:21Z,2010-05-07T22:58:18Z,marisa-demeglio
+1.0,359,validator styles,closed,major,fixed,defect,marisa-demeglio,2010-04-30T21:00:42Z,2010-05-07T19:07:29Z,marisa-demeglio
+1.0,353,remove F1 test exception dialog,closed,trivial,fixed,task,daniel-weck,2010-04-29T18:07:05Z,2010-04-29T22:41:40Z,daniel-weck
+1.0,349,"When export to DAISY and not valid, warn and display validation dialog",closed,major,fixed,task,daniel-weck,2010-04-29T16:54:07Z,2010-04-29T22:29:01Z,daniel-weck
+1.0,339,"Search F3/SHIFT-F3 in sortable list view (app prefs) needs to operate on ordered list, not backend data",closed,trivial,fixed,enhancement,daniel-weck,2010-04-28T12:28:25Z,2010-04-29T21:52:15Z,daniel-weck
+1.0,351,"validator dialog tab contents should not be empty: display ""OK"" message of some sort",closed,trivial,fixed,enhancement,marisa-demeglio,2010-04-29T17:22:13Z,2010-04-29T21:00:20Z,daniel-weck
+1.0,350,validator dialog tab header should display number of issues,closed,trivial,fixed,enhancement,marisa-demeglio,2010-04-29T17:21:36Z,2010-04-29T20:58:51Z,daniel-weck
+1.0,324,test: audio not imported,closed,blocker,fixed,defect,daniel-weck,2010-04-23T03:10:13Z,2010-04-29T20:56:54Z,marisa-demeglio
+1.0,290,validator dialog: accessibility review,closed,blocker,fixed,defect,marisa-demeglio,2010-04-10T01:29:54Z,2010-04-29T20:56:07Z,marisa-demeglio
+1.0,289,metadata editor: accessibility review,closed,blocker,fixed,defect,marisa-demeglio,2010-04-10T01:29:08Z,2010-04-29T20:55:59Z,marisa-demeglio
+1.0,343,validation dialog right pane text should use the Tobi standard accessible TextBox,closed,major,fixed,enhancement,marisa-demeglio,2010-04-28T12:51:18Z,2010-04-29T19:40:50Z,daniel-weck
+1.0,347,metadata editor: ID checkbox must provide UIAutomationProperties.Name,closed,minor,fixed,enhancement,daniel-weck,2010-04-29T01:17:53Z,2010-04-29T19:40:45Z,daniel-weck
+1.0,261,"on open, file does not exist gives scary message (looks like regular exception dialog)",closed,minor,fixed,enhancement,daniel-weck,2010-04-01T15:20:29Z,2010-04-29T18:20:43Z,daniel-weck
+1.0,352,FlowDocument search should select markup as well (not just text),closed,major,fixed,enhancement,daniel-weck,2010-04-29T17:27:01Z,2010-04-29T18:05:38Z,daniel-weck
+1.0,275,XukOut: name/value attributes with blank value should not be saved,closed,major,invalid,defect,daniel-weck,2010-04-08T01:18:15Z,2010-04-29T16:04:06Z,marisa-demeglio
+1.0,173,time step back and forth: setting + UI for list of pre-defined values (currently 1s),closed,minor,fixed,enhancement,daniel-weck,2010-03-03T16:12:10Z,2010-04-28T16:22:57Z,daniel-weck
+1.0,342,validation dialog right pane container panel should not be focusable,closed,trivial,fixed,enhancement,marisa-demeglio,2010-04-28T12:50:37Z,2010-04-28T14:48:03Z,daniel-weck
+1.0,341,metadata dialog horizontal scrollbar needed to avoid tall list items,closed,minor,fixed,defect,marisa-demeglio,2010-04-28T12:50:02Z,2010-04-28T14:45:31Z,daniel-weck
+1.0,345,validation dialog tab headers need ControlTemplate with TextBlock so that UIAutomation.Name is automatic,closed,major,fixed,defect,daniel-weck,2010-04-28T12:53:02Z,2010-04-28T14:44:20Z,daniel-weck
+1.0,344,validation dialog list items need UIAutomation.Name in ListItemTemplate,closed,major,fixed,defect,marisa-demeglio,2010-04-28T12:52:09Z,2010-04-28T14:44:15Z,daniel-weck
+1.0,305,auto playback and dialogs,closed,major,fixed,defect,,2010-04-14T07:07:19Z,2010-04-28T14:43:57Z,marisa-demeglio
+1.0,330,waveform time ruler shouldn't span all the way to the right of the scroll area,closed,trivial,fixed,enhancement,daniel-weck,2010-04-26T06:55:07Z,2010-04-28T01:04:59Z,daniel-weck
+1.0,281,validation and metadata editor: localize strings,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:37:56Z,2010-04-27T08:28:16Z,marisa-demeglio
+1.0,297,reduce log output verbosity,closed,minor,fixed,enhancement,daniel-weck,2010-04-12T14:52:03Z,2010-04-25T10:35:34Z,daniel-weck
+1.0,302,"CTRL-K shortcut for ""mark TreeNode"" command (tick box)",closed,minor,fixed,enhancement,daniel-weck,2010-04-13T14:25:16Z,2010-04-25T10:35:27Z,daniel-weck
+1.0,265,audio restored state (selection and playhead) sometimes out of place after undo/redo,closed,minor,fixed,defect,daniel-weck,2010-04-01T16:51:14Z,2010-04-23T17:02:49Z,daniel-weck
+1.0,316,"title heading should be in navigation tree, at top",closed,minor,fixed,enhancement,daniel-weck,2010-04-20T13:16:36Z,2010-04-21T10:26:34Z,daniel-weck
+1.0,319,"add a ""sortable"" icon on the column header for app prefs",closed,trivial,fixed,enhancement,daniel-weck,2010-04-21T07:27:03Z,2010-04-21T10:07:31Z,daniel-weck
+1.0,318,auto-sort the app settings by name as soon as popup window shown,closed,trivial,fixed,enhancement,daniel-weck,2010-04-20T22:31:46Z,2010-04-21T10:07:27Z,daniel-weck
+1.0,295,"When select heading in last page of doc, page list selection not refreshed correctly (navigation pane)",closed,major,fixed,defect,daniel-weck,2010-04-12T14:47:56Z,2010-04-21T00:55:59Z,daniel-weck
+1.0,312,headings view expand node sometimes doesn't work !,closed,trivial,fixed,defect,daniel-weck,2010-04-19T05:02:32Z,2010-04-21T00:55:34Z,daniel-weck
+1.0,282,capture treenode selection event in validators,closed,blocker,fixed,defect,marisa-demeglio,2010-04-08T02:05:09Z,2010-04-20T23:37:29Z,marisa-demeglio
+1.0,315,FlowDocument color changes should trigger instant refresh,closed,minor,fixed,enhancement,daniel-weck,2010-04-20T13:15:34Z,2010-04-20T22:27:19Z,daniel-weck
+1.0,233,externalize all colors in the Document view to preferences,closed,trivial,fixed,enhancement,daniel-weck,2010-03-11T23:12:24Z,2010-04-19T01:30:47Z,daniel-weck
+1.0,296,FlowDocument pagenum colors configurable in app prefs,closed,major,fixed,enhancement,daniel-weck,2010-04-12T14:49:09Z,2010-04-19T01:30:32Z,daniel-weck
+1.0,310,drag drop XUK file onto app window should open project,closed,minor,fixed,enhancement,daniel-weck,2010-04-18T18:12:11Z,2010-04-19T00:03:41Z,daniel-weck
+1.0,308,validation dialog: copy all errors,closed,minor,fixed,enhancement,marisa-demeglio,2010-04-16T09:20:23Z,2010-04-19T00:00:35Z,marisa-demeglio
+1.0,293,popup dialog blur background => slugglish UI with some machines,closed,major,fixed,defect,daniel-weck,2010-04-12T14:44:23Z,2010-04-18T18:57:28Z,daniel-weck
+1.0,298,Lame.exe not deployed by ClickOnce,closed,critical,fixed,defect,daniel-weck,2010-04-12T14:56:12Z,2010-04-18T18:57:23Z,daniel-weck
+1.0,294,Export DAISY with MP3 encoding doesn't work,closed,blocker,fixed,defect,avneesh-singh,2010-04-12T14:46:27Z,2010-04-18T18:57:19Z,daniel-weck
+1.0,300,add language / thread.culture in anonyous usage logging,closed,trivial,fixed,enhancement,daniel-weck,2010-04-12T22:24:43Z,2010-04-18T18:18:58Z,daniel-weck
+1.0,271,metadata validator: synonyms,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:10:28Z,2010-04-16T07:52:50Z,marisa-demeglio
+1.0,291,metadata synonyms: generalized approach to import,closed,major,fixed,enhancement,marisa-demeglio,2010-04-10T02:08:31Z,2010-04-16T04:01:19Z,marisa-demeglio
+1.0,286,Few problems in metadata.,closed,minor,duplicate,enhancement,marisa-demeglio,2010-04-08T11:56:40Z,2010-04-15T04:23:18Z,rachana-singh
+1.0,303,Highlight node of unknown type causes strange behavior,closed,major,invalid,defect,daniel-weck,2010-04-14T04:18:35Z,2010-04-14T05:10:16Z,marisa-demeglio
+1.0,277,Metadata validator: use event aggregator,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:24:23Z,2010-04-14T04:24:56Z,marisa-demeglio
+1.0,283,Validation: review links,closed,major,fixed,defect,marisa-demeglio,2010-04-08T02:07:51Z,2010-04-14T04:16:23Z,marisa-demeglio
+1.0,274,Daisy to XUK import,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:16:39Z,2010-04-10T02:07:20Z,marisa-demeglio
+1.0,273,metadata editor: considerations of new design,closed,major,wontfix,enhancement,marisa-demeglio,2010-04-08T01:14:47Z,2010-04-10T02:04:44Z,marisa-demeglio
+1.0,288,validator node template font,closed,major,fixed,defect,marisa-demeglio,2010-04-08T23:37:29Z,2010-04-10T00:24:51Z,marisa-demeglio
+1.0,272,metadata error message improvement,closed,major,wontfix,enhancement,marisa-demeglio,2010-04-08T01:12:28Z,2010-04-09T23:25:09Z,marisa-demeglio
+1.0,270,metadata editor: third instance of a metadata item does not report errors,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:08:54Z,2010-04-09T04:03:23Z,marisa-demeglio
+1.0,279,Validation tree node template,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:36:27Z,2010-04-09T03:19:45Z,marisa-demeglio
+1.0,278,Validator: nice names in the tab control,closed,major,fixed,defect,marisa-demeglio,2010-04-08T01:25:16Z,2010-04-09T03:19:28Z,marisa-demeglio
+1.0,268,application prefs search F3 shortcuts (global command),closed,trivial,fixed,defect,daniel-weck,2010-04-06T13:24:27Z,2010-04-08T09:26:27Z,daniel-weck
+1.0,276,AudioContentValidator: efficiency enhancement,closed,major,fixed,enhancement,marisa-demeglio,2010-04-08T01:23:13Z,2010-04-08T08:57:32Z,marisa-demeglio
+1.0,189,Entering Alphanumeric character in dtb:revision of the metadata content raises exception.,closed,major,worksforme,defect,marisa-demeglio,2010-03-04T09:43:19Z,2010-04-08T01:56:46Z,rachana-singh
+1.0,241,selecting any item in the metadata gets automatically added in the list.,closed,trivial,invalid,defect,marisa-demeglio,2010-03-18T07:32:36Z,2010-04-08T01:52:18Z,rachana-singh
+1.0,86,display the total time of the document/book,closed,major,fixed,enhancement,daniel-weck,2009-05-15T17:16:04Z,2010-04-06T22:54:05Z,daniel-weck
+1.0,264,"slow lock-ups on Windows 7 when AutoPlay is on, navigating phrases",closed,minor,fixed,enhancement,daniel-weck,2010-04-01T16:15:03Z,2010-04-06T01:17:08Z,daniel-weck
+1.0,177,setting to allow XUK pretty format,closed,minor,fixed,task,daniel-weck,2010-03-03T16:16:16Z,2010-04-06T01:17:02Z,daniel-weck
+1.0,168,Text document formatting depends on audio,closed,minor,fixed,enhancement,daniel-weck,2010-03-02T12:03:37Z,2010-04-01T21:47:50Z,daniel-weck
+1.0,259,selection visually disappears on rewind/forward when IsAutoPlay is on,closed,minor,fixed,defect,daniel-weck,2010-04-01T15:02:02Z,2010-04-01T17:13:12Z,daniel-weck
+1.0,263,"auto-record lands on next audio, stops recording, but shows previous recording selection",closed,minor,fixed,defect,daniel-weck,2010-04-01T16:13:44Z,2010-04-01T16:50:16Z,daniel-weck
+1.0,260,Thread.IsAlive not working on Windows Seven (slow refresh while loop),closed,major,fixed,defect,daniel-weck,2010-04-01T15:05:02Z,2010-04-01T16:11:50Z,daniel-weck
+1.0,262,TEXT-only sub tree node doesn't prevent record !,closed,critical,fixed,defect,daniel-weck,2010-04-01T15:26:27Z,2010-04-01T15:39:46Z,daniel-weck
+1.0,247,double-clicking fast on record or monitor button leads to crashes,closed,minor,fixed,defect,daniel-weck,2010-03-26T19:06:06Z,2010-04-01T15:23:15Z,daniel-weck
+1.0,205,Exporting while audioExportEncodeToMP3 is checked raises a message window.,closed,minor,worksforme,defect,daniel-weck,2010-03-04T13:30:29Z,2010-04-01T01:57:22Z,rachana-singh
+1.0,167,Search as you type for application preferences,closed,major,fixed,task,daniel-weck,2010-02-27T16:38:05Z,2010-04-01T01:57:00Z,daniel-weck
+1.0,228,Move to next recordable event required,closed,major,fixed,enhancement,daniel-weck,2010-03-11T03:14:47Z,2010-03-30T23:57:13Z,avneesh-singh
+1.0,256,Windows 7 (and maybe Vista) UI lockup on waveform load,closed,critical,fixed,defect,daniel-weck,2010-03-30T06:49:37Z,2010-03-30T17:31:33Z,daniel-weck
+1.0,96,CTRL-P with keyboard focus on text => print dialog !,closed,minor,worksforme,defect,daniel-weck,2009-06-23T20:32:47Z,2010-03-30T00:42:28Z,daniel-weck
+1.0,248,weird audio playback and crashes,closed,major,fixed,defect,daniel-weck,2010-03-29T14:15:55Z,2010-03-30T00:19:26Z,daniel-weck
+1.0,232,note/noteref navigation,closed,minor,fixed,enhancement,daniel-weck,2010-03-11T11:43:04Z,2010-03-26T18:16:55Z,daniel-weck
+1.0,166,"global asynchronicity/threading problems, exclusive operations (canExecute ?)",closed,critical,fixed,defect,daniel-weck,2010-02-27T15:37:51Z,2010-03-26T16:23:13Z,daniel-weck
+1.0,230,Screen reader label: document/structure focus landing point,closed,minor,fixed,enhancement,daniel-weck,2010-03-11T11:39:46Z,2010-03-26T02:27:16Z,daniel-weck
+1.0,244,"audio device detection: implement added, removed events",closed,minor,duplicate,enhancement,daniel-weck,2010-03-22T14:35:47Z,2010-03-26T02:26:15Z,daniel-weck
+1.0,235,Preference for audio input/output device,closed,minor,duplicate,enhancement,daniel-weck,2010-03-12T13:16:42Z,2010-03-26T02:25:51Z,daniel-weck
+1.0,234,Preference for audio input/output device,closed,minor,fixed,enhancement,daniel-weck,2010-03-12T12:37:24Z,2010-03-26T02:25:44Z,daniel-weck
+1.0,209,double-clicking on record button is problematic,closed,minor,fixed,defect,daniel-weck,2010-03-04T18:55:40Z,2010-03-26T02:25:23Z,daniel-weck
+1.0,174,audio trim: delete on either sides of a selection,closed,major,invalid,task,daniel-weck,2010-03-03T16:12:39Z,2010-03-26T02:24:59Z,daniel-weck
+1.0,175,audio trim left/right of playhead,closed,major,fixed,enhancement,daniel-weck,2010-03-03T16:13:16Z,2010-03-26T02:24:22Z,daniel-weck
+1.0,231,VU/Peak meter: add calibration and peak marks,closed,minor,fixed,enhancement,daniel-weck,2010-03-11T11:40:53Z,2010-03-26T01:53:53Z,daniel-weck
+1.0,129,image/caption in DTBOOK => audio narrate both ?,closed,minor,fixed,enhancement,daniel-weck,2009-09-06T22:17:48Z,2010-03-24T15:36:22Z,daniel-weck
+1.0,190,"structure trail, popup list of children does not close until other TreeNode gets selected",closed,minor,fixed,defect,daniel-weck,2010-03-04T11:30:24Z,2010-03-13T11:55:42Z,daniel-weck
+1.0,218,Audio waveform navigation: focus is sometimes stolen by structure navigation (tree view),closed,minor,fixed,enhancement,daniel-weck,2010-03-08T09:18:32Z,2010-03-11T23:43:18Z,daniel-weck
+1.0,226,"Structrure Trail up/down commands need fixing, UIAutomation.Name must be in sync",closed,major,fixed,defect,daniel-weck,2010-03-09T08:47:57Z,2010-03-11T11:37:43Z,daniel-weck
+1.0,170,setting for audio cues on/off,closed,minor,fixed,enhancement,daniel-weck,2010-03-03T16:08:12Z,2010-03-11T00:04:02Z,daniel-weck
+1.0,206,Audio selection  with keyboard while playback raises message window.,closed,major,fixed,defect,daniel-weck,2010-03-04T13:33:02Z,2010-03-09T16:47:44Z,rachana-singh
+1.0,215,Selection is not in sync with clicking on waveform,closed,minor,invalid,enhancement,daniel-weck,2010-03-05T13:17:14Z,2010-03-09T08:51:42Z,rachana-singh
+1.0,217,Windows 7 64 bits Tobi crashes at startup,closed,blocker,fixed,defect,daniel-weck,2010-03-08T08:00:52Z,2010-03-09T08:48:16Z,daniel-weck
+1.0,216,XukIn missing data (ManagedMedia) recovery strategy,closed,trivial,duplicate,enhancement,daniel-weck,2010-03-07T11:47:44Z,2010-03-08T11:43:30Z,daniel-weck
+1.0,176,audio selection using SHIFT + mouse click,closed,major,fixed,enhancement,daniel-weck,2010-03-03T16:15:10Z,2010-03-07T22:45:53Z,daniel-weck
+1.0,113,remove duplicate message for save-as over an existing file,closed,minor,invalid,enhancement,daniel-weck,2009-07-31T14:43:54Z,2010-03-07T02:03:15Z,daniel-weck
+1.0,169,Setting for time representation,closed,minor,fixed,enhancement,daniel-weck,2010-03-02T17:40:03Z,2010-03-07T01:59:08Z,daniel-weck
+1.0,213,"Commands keep reference to original audio, hogs files during cleanup",closed,minor,fixed,enhancement,daniel-weck,2010-03-05T03:55:07Z,2010-03-07T01:59:02Z,daniel-weck
+1.0,212,audio clipboard needs to be flushed when cleanup(),closed,major,fixed,defect,daniel-weck,2010-03-05T03:53:01Z,2010-03-06T10:30:14Z,daniel-weck
+1.0,99,implement Save As with option to re-open project from new location,closed,minor,fixed,enhancement,daniel-weck,2009-07-09T12:36:44Z,2010-03-06T10:30:11Z,daniel-weck
+1.0,112,"implement progress bar for copy of the ""Data"" folder (save-as)",closed,minor,fixed,enhancement,daniel-weck,2009-07-31T14:41:31Z,2010-03-05T21:22:56Z,daniel-weck
+1.0,211,progress bar for cleanup (force single data provider copies a file),closed,minor,fixed,enhancement,daniel-weck,2010-03-05T02:25:20Z,2010-03-05T20:17:28Z,daniel-weck
+1.0,171,waveform loading for large audio file takes ages to seek despite small width (skip bytes),closed,major,invalid,defect,daniel-weck,2010-03-03T16:09:53Z,2010-03-05T15:46:55Z,daniel-weck
+1.0,135,Null reference exception on empty metadata.,closed,major,worksforme,defect,marisa-demeglio,2009-11-04T06:14:54Z,2010-03-05T03:17:53Z,rachana-singh
+1.0,172,"validation is ""stuck"" on previously-opened book",closed,major,fixed,defect,marisa-demeglio,2010-03-03T16:10:54Z,2010-03-05T02:38:18Z,daniel-weck
+1.0,194,Pressing space bar after recording has started on a sentence throws exception,closed,major,duplicate,defect,daniel-weck,2010-03-04T13:07:23Z,2010-03-04T18:55:56Z,chhavi-negi
+1.0,121,"Document's IsDirty should be linked to UndoRedo and ""last saved"" stack pointer",closed,major,fixed,defect,daniel-weck,2009-09-06T16:14:21Z,2010-03-04T11:29:07Z,daniel-weck
+,393,Add some description. Clear it and do undo. Exception raised.,new,major,,defect,daniel-weck,2011-08-06T18:52:25Z,2011-08-06T18:52:25Z,chhavi-negi
+,386,"Click on slider in the audio pane while monitoring is on, waveform loads but doesn't get updated on audio pane.",closed,minor,fixed,defect,daniel-weck,2010-05-27T12:22:33Z,2010-05-30T09:14:26Z,chhavi-negi
+,387,Audio settings behave abnormally. Do not play a phrase when settings changed,closed,major,fixed,defect,daniel-weck,2010-05-27T13:12:50Z,2010-05-30T09:14:21Z,chhavi-negi
+,385,Behavioral problem in waveform while selecting in strucure trail,closed,minor,invalid,defect,daniel-weck,2010-05-26T11:58:31Z,2010-05-27T08:48:09Z,rachana-singh
+,379,Exception raised on Importing Dtbook.,closed,major,fixed,defect,daniel-weck,2010-05-15T08:19:31Z,2010-05-15T09:41:51Z,rachana-singh
+,374,"Assertion window raised on ""Find"" in Document pane.",closed,minor,worksforme,defect,daniel-weck,2010-05-12T11:57:13Z,2010-05-12T12:49:56Z,rachana-singh
+,371,Clean up during autoplay raises Assertion window,closed,minor,fixed,defect,daniel-weck,2010-05-12T09:07:38Z,2010-05-12T11:14:09Z,rachana-singh
+,364,"For name search in Application preference window, have to scroll down",closed,trivial,fixed,defect,,2010-05-04T08:05:06Z,2010-05-05T12:19:59Z,rachana-singh
+,365,Exception raised on selecting chunk of audio at different places.,closed,major,fixed,defect,daniel-weck,2010-05-04T09:37:05Z,2010-05-04T21:27:44Z,rachana-singh
+,363,"Strange behavior of Text search Using ""Find"" on Document pane.",closed,trivial,invalid,defect,,2010-05-04T07:56:10Z,2010-05-04T19:43:30Z,rachana-singh
+,362,Autoplay gets unchecked and playback stops on opening any dialogebox,closed,major,invalid,defect,daniel-weck,2010-05-03T11:38:07Z,2010-05-04T19:40:12Z,rachana-singh
+,355,metadata accepts multiple z39-86-extension and throws exception,closed,minor,invalid,defect,,2010-04-30T10:44:42Z,2010-04-30T13:04:58Z,rachana-singh
+,354,metadata accepts multiple dc:titles,closed,minor,invalid,defect,,2010-04-30T08:00:28Z,2010-04-30T09:05:45Z,rachana-singh
+,348,Record button disabled in XML dtbook,closed,major,fixed,defect,daniel-weck,2010-04-29T09:29:42Z,2010-04-29T15:25:14Z,rachana-singh
+,327,metadata editor: list items look huge,closed,major,duplicate,defect,,2010-04-24T02:28:50Z,2010-04-28T12:55:32Z,marisa-demeglio
+,285,Zooming audio and inserting wave file in between raises exception.,closed,major,fixed,defect,daniel-weck,2010-04-08T09:28:37Z,2010-04-28T01:10:06Z,rachana-singh
+,336,Audio struck making peak meter move up and down,closed,minor,fixed,defect,,2010-04-26T18:26:25Z,2010-04-28T00:04:41Z,rachana-singh
+,332,Valentine Hauy book gives Assertion window on Clean Up,closed,minor,worksforme,defect,daniel-weck,2010-04-26T09:25:41Z,2010-04-27T23:08:10Z,chhavi-negi
+,321,Playback start on its own on importing any DTBook when autoplay is checked..,closed,minor,worksforme,defect,,2010-04-22T09:24:23Z,2010-04-27T22:05:31Z,rachana-singh
+,338,Abnormal behavior while autoplay,closed,major,invalid,defect,daniel-weck,2010-04-27T10:55:16Z,2010-04-27T20:41:26Z,chhavi-negi
+,337,Assertion window on importing Thomas Jefferson DTbook,closed,major,fixed,defect,,2010-04-27T08:06:21Z,2010-04-27T20:40:14Z,rachana-singh
+,335,Closing Metadata window wipes off waveform and stops playback.,closed,major,fixed,defect,,2010-04-26T14:11:05Z,2010-04-27T20:29:09Z,rachana-singh
+,333,Playback is looping at a particular phrase,closed,major,worksforme,defect,daniel-weck,2010-04-26T11:59:06Z,2010-04-27T20:19:22Z,chhavi-negi
+,334,Exception raised on  Jump to the end of the audio content.,closed,major,fixed,defect,,2010-04-26T14:03:39Z,2010-04-27T20:18:44Z,rachana-singh
+,320,"Playback disabled on ""copy to clipboard"".",closed,major,invalid,defect,,2010-04-22T09:17:11Z,2010-04-27T17:53:06Z,rachana-singh
+,325,test: gray box in the middle of the waveform display,closed,major,fixed,defect,,2010-04-23T03:17:45Z,2010-04-25T10:33:22Z,marisa-demeglio
+,323,test: tobi menu quit rename suggest,closed,minor,fixed,defect,,2010-04-23T02:53:29Z,2010-04-23T16:51:32Z,marisa-demeglio
+,313,Validation failed in export in ClickOnce .NET4.,closed,major,fixed,defect,daniel-weck,2010-04-19T11:41:15Z,2010-04-19T14:13:47Z,rachana-singh
+,301,TOBI window  freezes on next phrase recording.,closed,major,fixed,defect,daniel-weck,2010-04-13T13:16:48Z,2010-04-19T04:46:06Z,rachana-singh
+,269,occasional bug while clean up used data,closed,minor,fixed,defect,daniel-weck,2010-04-07T13:27:05Z,2010-04-08T08:03:50Z,rachana-singh
+,253,On toggle playback clicking on few buttons lead to crash.,closed,minor,fixed,defect,daniel-weck,2010-03-30T06:36:24Z,2010-04-01T15:23:35Z,rachana-singh
+,249,Clicking on Document pane during playback raises Null reference : Occasional behavior,closed,minor,fixed,defect,daniel-weck,2010-03-30T06:24:09Z,2010-04-01T15:23:27Z,rachana-singh
+,250,"""Open recent files"" do not get updated with last file closed.",closed,trivial,fixed,defect,daniel-weck,2010-03-30T06:25:05Z,2010-03-31T16:09:46Z,rachana-singh
+,257,Exception raised on Preview after splitting and merging is done.,closed,major,fixed,defect,daniel-weck,2010-03-30T06:50:34Z,2010-03-31T08:34:01Z,rachana-singh
+,254,Cut paste from clipboard raises exception.,closed,major,fixed,defect,daniel-weck,2010-03-30T06:40:13Z,2010-03-31T07:39:52Z,rachana-singh
+,252,Randomly clicking on Transport bar buttons makes 2-3 voices audible at a time with playback enabled.,closed,major,fixed,defect,daniel-weck,2010-03-30T06:33:08Z,2010-03-31T07:18:09Z,rachana-singh
+,255,Clicking on few buttons in transport bar doesn't  make any difference.,closed,minor,fixed,defect,daniel-weck,2010-03-30T06:45:37Z,2010-03-30T19:17:05Z,rachana-singh
+,239,No waveform But playback can be heard.,closed,minor,invalid,defect,daniel-weck,2010-03-17T09:56:18Z,2010-03-30T00:31:50Z,rachana-singh
+,236,Toogle Autoplay leads to crash,closed,trivial,fixed,defect,daniel-weck,2010-03-14T08:43:36Z,2010-03-30T00:30:58Z,rachana-singh
+,237,Few buttons should be disabled if there is no document.,closed,minor,fixed,defect,daniel-weck,2010-03-16T17:32:06Z,2010-03-26T16:19:17Z,rachana-singh
+,245,Select All content should be disabled during recording/Monitoring and for no audio.,closed,minor,fixed,enhancement,daniel-weck,2010-03-26T06:59:30Z,2010-03-26T16:13:27Z,rachana-singh
+,246,Usability issue: Not able to use Find in Application preferences,closed,minor,duplicate,defect,daniel-weck,2010-03-26T14:05:29Z,2010-03-26T16:07:50Z,rachana-singh
+,240,Null reference window raised on inserting wave file.,closed,minor,fixed,defect,daniel-weck,2010-03-17T10:05:10Z,2010-03-25T13:59:12Z,rachana-singh
+,242,Null reference while moving through the selection Up/Down one level in Document tree structure.,closed,major,invalid,defect,daniel-weck,2010-03-18T12:21:23Z,2010-03-24T15:38:11Z,rachana-singh
+,238,Null reference while opening a book during recording.,closed,minor,duplicate,defect,daniel-weck,2010-03-16T18:20:47Z,2010-03-16T18:23:47Z,rachana-singh
+,227,occasional bug in publish channel exists,closed,minor,fixed,defect,avneesh-singh,2010-03-10T06:02:19Z,2010-03-10T06:02:37Z,rachana-singh
+,225,Audio cursor not in sync with SENT in Structure Trail while recording,closed,minor,fixed,defect,daniel-weck,2010-03-09T07:11:52Z,2010-03-09T16:47:22Z,rachana-singh
+,201,Recording done over already recorded phrases raises an occasional exception,closed,major,fixed,defect,daniel-weck,2010-03-04T13:20:36Z,2010-03-05T15:44:59Z,chhavi-negi
+,188,Entering Alphanumeric character in Z39-86-extension-version of metadata content raises exception.,closed,minor,duplicate,defect,,2010-03-04T09:40:02Z,2010-03-04T19:31:51Z,rachana-singh
+,196,Metadata content does not get updated when Metadata name changes through scroll box,closed,minor,invalid,defect,daniel-weck,2010-03-04T13:12:13Z,2010-03-04T19:28:13Z,chhavi-negi
+,193,Recording on an audio wave raises exception in some cases,closed,major,duplicate,defect,daniel-weck,2010-03-04T13:03:40Z,2010-03-04T18:46:27Z,chhavi-negi
+,199,On doing Export after Save as exception crashes Tobi.,closed,major,duplicate,defect,daniel-weck,2010-03-04T13:18:25Z,2010-03-04T18:44:37Z,chhavi-negi
+,203,"On pressing Ctrl Space, preview does not take place",closed,minor,duplicate,defect,daniel-weck,2010-03-04T13:23:38Z,2010-03-04T18:42:25Z,chhavi-negi
+,180,Metadata Edit while playback raises exception.,closed,minor,duplicate,defect,,2010-03-04T09:11:27Z,2010-03-04T18:36:01Z,rachana-singh
+,184,Opening book while recording raises crash.,closed,minor,duplicate,defect,,2010-03-04T09:22:43Z,2010-03-04T18:32:26Z,rachana-singh
+,183,Select Text while Recording raises Exception,closed,minor,duplicate,defect,,2010-03-04T09:18:28Z,2010-03-04T18:29:54Z,rachana-singh
+,182,Undo Redo while playback raises exception,closed,minor,duplicate,defect,,2010-03-04T09:16:41Z,2010-03-04T18:29:45Z,rachana-singh
+,181,Select text while monitoring raises exception,closed,minor,duplicate,defect,,2010-03-04T09:14:00Z,2010-03-04T18:29:37Z,rachana-singh
+,197,Save as while playing throws exception,closed,major,duplicate,defect,daniel-weck,2010-03-04T13:13:41Z,2010-03-04T18:27:16Z,chhavi-negi
+,207,Closing DTbook while playback leads to crash.,closed,minor,duplicate,defect,,2010-03-04T13:35:23Z,2010-03-04T18:26:03Z,rachana-singh
+,204,Data Clean up during Playback raises Message window.,closed,minor,duplicate,defect,,2010-03-04T13:26:24Z,2010-03-04T18:24:39Z,rachana-singh
+,200,Magnify audiopane while recording raises exception.,closed,minor,duplicate,defect,,2010-03-04T13:19:51Z,2010-03-04T18:24:26Z,rachana-singh
+,198,Click ADD/Remove in metadata while playback raises exception.,closed,minor,duplicate,defect,,2010-03-04T13:14:37Z,2010-03-04T18:24:17Z,rachana-singh
+,192,Undo while monitoring raises exception,closed,minor,duplicate,defect,,2010-03-04T13:00:15Z,2010-03-04T18:24:09Z,rachana-singh
+,187,Undo metadata contents while playback raises exception.,closed,minor,duplicate,defect,,2010-03-04T09:36:03Z,2010-03-04T18:23:47Z,rachana-singh
+,186,While playback edit metadata Exception occurs,closed,minor,duplicate,defect,,2010-03-04T09:33:11Z,2010-03-04T18:23:35Z,rachana-singh
+,185,Changing audio settings while playback raises exception.,closed,minor,duplicate,defect,,2010-03-04T09:24:50Z,2010-03-04T18:23:27Z,rachana-singh
+,202,Recording / Monitoring should be disabled in empty Document.,closed,trivial,invalid,defect,,2010-03-04T13:21:18Z,2010-03-04T18:21:26Z,rachana-singh
+,195,Condition that User should not select Desktop in Export FolderBrowserDialoge,closed,minor,invalid,enhancement,,2010-03-04T13:10:45Z,2010-03-04T18:20:00Z,rachana-singh
+,81,implement audio cut/copy/paste,closed,minor,fixed,enhancement,daniel-weck,2009-05-10T07:44:12Z,2010-03-03T15:58:54Z,daniel-weck
+,160,Insert wave at end of audio raises a message box,closed,minor,fixed,defect,daniel-weck,2009-11-10T08:58:47Z,2010-03-03T15:58:07Z,rachana-singh
+,117,After undo/redo state restore sometimes wrong offset (playhead and selection),closed,major,invalid,defect,daniel-weck,2009-08-17T10:55:29Z,2010-03-03T15:54:19Z,daniel-weck
+,93,append ellipsis to waveform display text when too long,closed,trivial,fixed,enhancement,daniel-weck,2009-05-20T16:57:41Z,2010-02-27T16:02:49Z,daniel-weck
+,85,implement alternative to FlowDocument using IE,closed,trivial,invalid,defect,daniel-weck,2009-05-12T17:07:48Z,2010-02-27T16:02:40Z,daniel-weck
+,128,"Find As You Type feature (TOC tree, Page list, Document, etc.)",closed,minor,fixed,task,tom-mcartney,2009-09-06T22:05:03Z,2010-02-27T16:02:08Z,daniel-weck
+,124,"""Asset Shelf"" functionality",closed,minor,invalid,task,daniel-weck,2009-09-06T17:25:37Z,2010-02-27T16:01:46Z,daniel-weck
+,75,Prepend license header in all source code,closed,minor,invalid,task,daniel-weck,2009-05-08T07:27:59Z,2010-02-27T16:01:17Z,daniel-weck
+,131,Metadata Pane View: review implementation details,closed,minor,fixed,enhancement,marisa-demeglio,2009-09-21T01:13:50Z,2010-02-27T16:00:58Z,marisa-demeglio
+,91,improve performance by not using CommandManager.RequerySuggested,closed,minor,invalid,enhancement,daniel-weck,2009-05-16T12:46:42Z,2010-02-27T16:00:10Z,daniel-weck
+,77,"context-dependent commands, IActiveAware",closed,minor,fixed,enhancement,daniel-weck,2009-05-08T07:52:27Z,2010-02-27T15:59:38Z,daniel-weck
+,73,update mechanism: download individual module assemblies DLL instead of entire installer,closed,minor,fixed,enhancement,rachana-singh,2009-05-05T20:05:42Z,2010-02-27T15:59:15Z,daniel-weck
+,72,create a Click-Once installer,closed,minor,fixed,enhancement,rachana-singh,2009-05-05T19:59:12Z,2010-02-27T15:58:40Z,daniel-weck
+,68,"Preferences: configurable options in application Settings, no UI necessary",closed,minor,fixed,enhancement,daniel-weck,2009-05-05T11:35:45Z,2010-02-27T15:58:32Z,daniel-weck
+,65,"display separation markers in document view, around each run, to show individual phrases",closed,minor,invalid,enhancement,daniel-weck,2009-05-05T10:55:22Z,2010-02-27T15:58:25Z,daniel-weck
+,33,Shell-driven view activation,closed,minor,invalid,enhancement,daniel-weck,2009-03-13T08:19:53Z,2010-02-27T15:57:11Z,daniel-weck
+,32,Language localization,closed,minor,fixed,enhancement,daniel-weck,2009-03-13T08:17:25Z,2010-02-27T15:56:40Z,daniel-weck
+,28,"Dynamic menubar / toolbar for per-module commands, and views on/off",closed,minor,fixed,enhancement,daniel-weck,2009-03-13T08:06:32Z,2010-02-27T15:56:33Z,daniel-weck
+,130,Audio pane buttons strip WrapPanel stopped working !,closed,minor,fixed,defect,daniel-weck,2009-09-06T22:39:12Z,2010-02-27T15:56:10Z,daniel-weck
+,87,add expander to button toolbars for when magnifying,closed,minor,fixed,defect,daniel-weck,2009-05-16T08:20:11Z,2010-02-27T15:56:04Z,daniel-weck
+,47,Global contextual help commanding,closed,minor,invalid,defect,daniel-weck,2009-05-02T11:24:49Z,2010-02-27T15:55:04Z,daniel-weck
+,55,enable shortcut to grow selection to parent,closed,minor,fixed,defect,daniel-weck,2009-05-05T10:40:16Z,2010-02-27T15:54:42Z,daniel-weck
+,31,Audio waveform editor,closed,major,fixed,task,daniel-weck,2009-03-13T08:15:39Z,2010-02-27T15:54:25Z,daniel-weck
+,122,implement AutoPlayPreview,closed,major,fixed,enhancement,daniel-weck,2009-09-06T16:19:00Z,2010-02-27T15:53:24Z,daniel-weck
+,69,improve logging messages,closed,major,fixed,enhancement,daniel-weck,2009-05-05T11:37:38Z,2010-02-27T15:52:50Z,daniel-weck
+,45,Daisy 3 import: progress dialog,closed,major,fixed,enhancement,daniel-weck,2009-04-12T13:46:54Z,2010-02-27T15:52:44Z,daniel-weck
+,106,block undo/redo and other operations whilst playing/recording.,closed,critical,duplicate,defect,daniel-weck,2009-07-12T17:57:34Z,2010-02-27T15:51:40Z,daniel-weck
+,152,Some keyboard shortcuts do not work.,closed,trivial,fixed,defect,,2009-11-04T15:19:29Z,2010-02-27T15:39:56Z,rachana-singh
+,150,Dosent stop recording when TOBI exit command is given.,closed,minor,duplicate,defect,,2009-11-04T15:05:29Z,2010-02-27T15:39:50Z,rachana-singh
+,143,Giving invalid character for dtb:revison crashes Tobi.,closed,minor,duplicate,defect,,2009-11-04T06:57:12Z,2010-02-27T15:39:13Z,rachana-singh
+,138,"Tobi window turns grey, no response on not saving the operations performed.",closed,minor,worksforme,defect,,2009-11-04T06:24:56Z,2010-02-27T15:38:32Z,rachana-singh
+,164,ContentDocumentValidator should cache DTDs,closed,major,fixed,enhancement,marisa-demeglio,2010-02-01T04:37:39Z,2010-02-27T15:36:52Z,marisa-demeglio
+,162,ContentDocumentValidator should use DTDs resource,closed,major,fixed,enhancement,marisa-demeglio,2010-02-01T04:34:47Z,2010-02-27T15:36:39Z,marisa-demeglio
+,165,ContentDocumentValidator should have more specific error messages,closed,major,invalid,defect,marisa-demeglio,2010-02-01T20:27:11Z,2010-02-27T15:36:20Z,marisa-demeglio
+,161,Undo while recording raises null reference,closed,major,duplicate,defect,,2009-11-10T09:16:08Z,2010-02-27T15:35:24Z,rachana-singh
+,159,Exception raised on undo and redo operations of audio.,closed,major,fixed,defect,,2009-11-09T12:30:56Z,2010-02-27T15:34:54Z,rachana-singh
+,158,Open DTBook on magnification throws null reference error,closed,major,fixed,defect,,2009-11-09T12:16:42Z,2010-02-27T15:34:36Z,rachana-singh
+,157,Cancelling while opening a book raises ArgumentOuofBound Exception,closed,major,fixed,defect,,2009-11-09T12:08:26Z,2010-02-27T15:34:07Z,rachana-singh
+,156,some of the Transport bar buttons disabled when audio stops on its own.,closed,major,worksforme,defect,,2009-11-05T11:36:12Z,2010-02-27T15:33:54Z,rachana-singh
+,149,Pressing F1 raises exception.,closed,major,invalid,defect,,2009-11-04T14:56:00Z,2010-02-27T15:31:34Z,rachana-singh
+,155,Audio pane becomes blank on inserting some types of waveform.,closed,major,worksforme,defect,,2009-11-05T11:33:07Z,2010-02-27T15:28:04Z,rachana-singh
+,153,Audio pane contains blue stripes on continuous UI magnification.,closed,major,wontfix,defect,,2009-11-05T11:23:47Z,2010-02-27T15:27:14Z,rachana-singh
+,148,Tobi crashes while opening DTbook during Recording,closed,major,invalid,defect,,2009-11-04T14:52:59Z,2010-02-27T15:26:22Z,rachana-singh
+,146,Recording goes on when project gets closed.,closed,major,invalid,defect,,2009-11-04T14:44:14Z,2010-02-27T15:26:06Z,rachana-singh
+,139,Null reference raised on performing some operations on audio,closed,major,invalid,defect,,2009-11-04T06:28:00Z,2010-02-27T15:25:31Z,rachana-singh
+,137,Null reference exception on editing metadata while playback is on.,closed,major,invalid,defect,daniel-weck,2009-11-04T06:22:00Z,2010-02-27T15:25:06Z,rachana-singh
+,136,Null reference exception raised on removing and adding names in metadata rapidly.,closed,major,invalid,defect,daniel-weck,2009-11-04T06:16:51Z,2010-02-27T15:21:09Z,rachana-singh
+,134,Null reference raised on Exporting the Dtbook.,closed,major,worksforme,defect,,2009-11-04T06:12:39Z,2010-02-27T15:19:18Z,rachana-singh
+,163,ContentDocumentValidator should identify required doctype,closed,major,invalid,enhancement,marisa-demeglio,2010-02-01T04:35:45Z,2010-02-02T01:55:30Z,marisa-demeglio
+,133,metadata editor bug: two same-name items and converters,closed,major,fixed,defect,marisa-demeglio,2009-09-25T03:45:43Z,2009-11-14T01:23:59Z,marisa-demeglio
+,140,Metadata accepts empty name and content.,closed,trivial,fixed,defect,,2009-11-04T06:47:46Z,2009-11-13T21:15:39Z,rachana-singh
+,151,Metadata date accepts alphabets also,closed,trivial,invalid,defect,,2009-11-04T15:09:35Z,2009-11-13T20:47:50Z,rachana-singh
+,154,Duplicate metadata contents gets added for different names.,closed,minor,invalid,defect,,2009-11-05T11:28:09Z,2009-11-13T20:45:40Z,rachana-singh
+,145,Null reference exception on Dtbook with empty metadata.,closed,minor,duplicate,defect,,2009-11-04T07:21:31Z,2009-11-13T20:43:56Z,rachana-singh
+,147,Project gets corrupted after exception occured for empty metadata contents.,closed,major,fixed,defect,,2009-11-04T14:48:42Z,2009-11-13T20:42:17Z,rachana-singh
+,142,Metadata accepts empty  and space character  for non empty names.,closed,minor,invalid,defect,,2009-11-04T06:53:34Z,2009-11-13T20:42:03Z,rachana-singh
+,144,Tobi crashes after adding empty content for some of the names in Metadata list.,closed,major,fixed,defect,,2009-11-04T07:04:46Z,2009-11-13T20:39:39Z,rachana-singh
+,141,Metadata accepts invalid date.,closed,trivial,invalid,defect,,2009-11-04T06:48:40Z,2009-11-13T17:56:14Z,rachana-singh
+,116,check accessibility of metadata editor,closed,major,fixed,task,marisa-demeglio,2009-08-16T05:06:52Z,2009-09-21T01:09:29Z,marisa-demeglio
+,22,remove '*' character in the wiki backup system,closed,minor,fixed,defect,daniel-weck,2008-10-25T09:09:21Z,2008-12-06T13:52:44Z,daniel-weck
+,25,Make Visual Studio solution compatible with Express edition,closed,critical,fixed,defect,daniel-weck,2008-12-03T10:59:23Z,2008-12-06T13:52:22Z,daniel-weck
+,20,C#.NET Winforms early prototyping,closed,major,fixed,task,daniel-weck,2008-03-21T10:45:54Z,2010-02-27T16:35:31Z,daniel-weck
+,7,Establish contact with usability expert from RNIB,closed,minor,fixed,task,stephen-hibberd,2008-02-14T23:34:25Z,2010-02-27T16:35:28Z,daniel-weck
+,11,Test Obi and identify patterns we need to mimic in Tobi,closed,major,invalid,task,john-worsfold,2008-02-15T16:00:50Z,2010-02-27T16:35:28Z,daniel-weck
+,14,Create a minimal OSGi profile for Tobi,closed,major,invalid,task,romain-deltour,2008-03-12T09:21:35Z,2010-02-27T16:35:28Z,ole-holst-andersen
+,16,Create list of Native Tobi plugins,closed,major,invalid,task,ole-holst-andersen,2008-03-12T16:20:18Z,2010-02-27T16:35:28Z,ole-holst-andersen
+,21,Publish the agenda for the meeting in Montana with Tom,closed,major,fixed,task,daniel-weck,2008-08-26T11:20:41Z,2010-02-27T16:35:28Z,daniel-weck
+,1,Organize meeting at RNIB for requirements gathering,closed,major,fixed,task,daniel-weck,2008-01-10T02:19:23Z,2010-02-27T16:35:23Z,daniel-weck
+,2,Setup a collaborative environment for Tobi developers,closed,major,fixed,task,daniel-weck,2008-01-10T03:22:08Z,2010-02-27T16:35:23Z,daniel-weck
+,3,Setup email notification for Trac Wiki and Ticket changes,closed,minor,fixed,enhancement,daniel-weck,2008-01-11T11:18:47Z,2010-02-27T16:35:23Z,daniel-weck
+,4,Setup the process for the formal requirements gathering.,closed,major,fixed,task,daniel-weck,2008-01-14T21:03:04Z,2010-02-27T16:35:23Z,daniel-weck
+,5,Setup new Trac/CVS-Dude accounts for the main RNIB contributors,closed,major,fixed,task,daniel-weck,2008-02-14T22:59:56Z,2010-02-27T16:35:23Z,daniel-weck
+,6,"Add a new Wiki page to describe document conventions (naming, dates, etc.)",closed,minor,fixed,task,daniel-weck,2008-02-14T23:04:00Z,2010-02-27T16:35:23Z,daniel-weck
+,8,Setup single Google calendar account for sharing RNIB/DAISY schedules,closed,minor,fixed,task,daniel-weck,2008-02-15T15:33:06Z,2010-02-27T16:35:23Z,daniel-weck
+,9,Find out about FTE allocation (Stephen),closed,minor,worksforme,task,daniel-weck,2008-02-15T15:49:08Z,2010-02-27T16:35:23Z,daniel-weck
+,10,Setup mailing-lists for Tobi / Pipeline collaboration,closed,minor,fixed,task,colin-garnham,2008-02-15T15:58:15Z,2010-02-27T16:35:23Z,daniel-weck
+,12,Setup a conference call with RNIB,closed,major,fixed,task,daniel-weck,2008-02-15T16:16:58Z,2010-02-27T16:35:23Z,daniel-weck
+,13,Ensure RNIB locate a studio/flat accommodation (4 beds) for the next meeting,closed,minor,fixed,task,stephen-hibberd,2008-02-16T08:32:58Z,2010-02-27T16:35:23Z,daniel-weck
+,15,Research the System.!AddIn namespace in .Net Framework 3.5,closed,major,fixed,task,stephen-hibberd,2008-03-12T09:25:37Z,2010-02-27T16:35:23Z,ole-holst-andersen
+,17,Clean Copenhagen meeting minutes,closed,minor,fixed,task,daniel-weck,2008-03-12T16:33:00Z,2010-02-27T16:35:23Z,daniel-weck
+,18,Arrange Tobi architecture con-call,closed,blocker,fixed,task,ole-holst-andersen,2008-03-12T17:13:44Z,2010-02-27T16:35:23Z,ole-holst-andersen
+,19,Obtain RNIB's use-case / stories template,closed,major,fixed,task,stephen-hibberd,2008-03-21T10:36:41Z,2010-02-27T16:35:23Z,daniel-weck
+,23,"remove / move ""toybox""",closed,trivial,invalid,task,daniel-weck,2008-10-25T09:13:38Z,2010-02-27T15:42:57Z,daniel-weck
+,24,Improve StatusBar,closed,trivial,invalid,enhancement,daniel-weck,2008-10-25T09:21:08Z,2010-02-27T15:42:57Z,daniel-weck
+,26,Central repository (i.e. global service) for preferences / options,closed,minor,fixed,enhancement,daniel-weck,2009-03-13T07:55:29Z,2010-02-27T15:42:57Z,daniel-weck
+,27,"Editable ""text"" document view",closed,minor,invalid,enhancement,daniel-weck,2009-03-13T07:59:35Z,2010-02-27T15:42:57Z,daniel-weck
+,29,Structure pane for document navigation,closed,major,duplicate,enhancement,daniel-weck,2009-03-13T08:08:52Z,2010-02-27T15:42:57Z,daniel-weck
+,30,Document metadata editor,closed,major,fixed,enhancement,daniel-weck,2009-03-13T08:13:49Z,2010-02-27T15:42:57Z,daniel-weck
+,34,"MVVM instead of Presenter, PresentationModel",closed,minor,invalid,enhancement,daniel-weck,2009-03-13T08:25:07Z,2010-02-27T15:42:57Z,daniel-weck
+,35,"WPF tree widget for DTBook navigation, using lazy-loading and Urakawa SDK Navigator",closed,major,fixed,task,tom-mcartney,2009-03-30T17:09:24Z,2010-02-27T15:42:57Z,daniel-weck
+,36,Migrate prototypes in the main code base,closed,blocker,fixed,task,daniel-weck,2009-04-01T10:21:30Z,2010-02-27T15:42:57Z,daniel-weck
+,37,Research and experiment for TOC / Navigation Center view,closed,major,fixed,task,tom-mcartney,2009-04-01T10:25:54Z,2010-02-27T15:42:57Z,daniel-weck
+,38,Migrate the Audio waveform+peakmeter protoypes to the CAG plugin architecture,closed,blocker,fixed,task,daniel-weck,2009-04-01T10:36:21Z,2010-02-27T15:42:57Z,daniel-weck
+,39,Port the FlowDocument protoype to the CAG plugin architecture,closed,blocker,fixed,task,daniel-weck,2009-04-01T10:36:56Z,2010-02-27T15:42:57Z,daniel-weck
+,40,Refactor the TOC and PageList protoypes into the CAG plugin architecture,closed,blocker,fixed,task,daniel-weck,2009-04-01T10:38:29Z,2010-02-27T15:42:57Z,daniel-weck
+,42,Document view: show current element path,closed,minor,fixed,defect,daniel-weck,2009-04-02T10:30:39Z,2010-02-27T15:42:57Z,daniel-weck
+,43,Docking windows: fix crashes (incompatilities with composite WPF regions),closed,minor,invalid,defect,daniel-weck,2009-04-12T13:37:55Z,2010-02-27T15:42:57Z,daniel-weck
+,44,Docking windows: restore adorning layer when floating,closed,minor,invalid,defect,daniel-weck,2009-04-12T13:40:12Z,2010-02-27T15:42:57Z,daniel-weck
+,46,Audio file stream access synchronization / lock,closed,minor,fixed,defect,daniel-weck,2009-04-28T08:56:27Z,2010-02-27T15:42:57Z,daniel-weck
+,48,structure breadcrumb (in document pane view) does not highlight in bold the correct path item,closed,minor,fixed,defect,daniel-weck,2009-05-03T12:17:28Z,2010-02-27T15:42:57Z,daniel-weck
+,49,selection in TOC generates OnTreeNodeSelected and potentially massive waveform re-generation,closed,critical,fixed,defect,daniel-weck,2009-05-03T12:19:19Z,2010-02-27T15:42:57Z,daniel-weck
+,50,"context menu in TOC does not collapse/expand itself, but everything",closed,minor,invalid,defect,tom-mcartney,2009-05-03T12:20:29Z,2010-02-27T15:42:57Z,daniel-weck
+,51,wave form drawing clipping issue in AdornerLayer,closed,minor,fixed,defect,daniel-weck,2009-05-03T12:21:32Z,2010-02-27T15:42:57Z,daniel-weck
+,52,fix proactive feedback on record/play and audio navigation buttons,closed,critical,fixed,defect,daniel-weck,2009-05-03T19:45:31Z,2010-02-27T15:42:57Z,daniel-weck
+,53,"recorded audio is cut short at the end, why ?",closed,blocker,invalid,defect,daniel-weck,2009-05-03T19:46:45Z,2010-02-27T15:42:57Z,daniel-weck
+,54,add a monitoring-recording mode,closed,major,fixed,enhancement,daniel-weck,2009-05-03T19:51:06Z,2010-02-27T15:42:57Z,daniel-weck
+,57,display text (if any) under waveform for each chunk,closed,minor,fixed,enhancement,daniel-weck,2009-05-05T10:40:26Z,2010-02-27T15:42:57Z,daniel-weck
+,58,show the current PCM format somewhere in the UI,closed,major,fixed,enhancement,daniel-weck,2009-05-05T10:40:30Z,2010-02-27T15:42:57Z,daniel-weck
+,59,"show the total document time, and the duration of the currently-displayed waveform audio",closed,major,fixed,enhancement,daniel-weck,2009-05-05T10:40:34Z,2010-02-27T15:42:57Z,daniel-weck
+,60,show time (i.e. duration) while recording audio,closed,major,fixed,enhancement,daniel-weck,2009-05-05T10:40:37Z,2010-02-27T15:42:57Z,daniel-weck
+,61,"add phrase detection (automatic text advance while recording, due to silence detection)",closed,major,invalid,enhancement,daniel-weck,2009-05-05T10:42:25Z,2010-02-27T15:42:57Z,daniel-weck
+,62,recording volume calibration feature should use the preview mode of AudioRecorder (listening-only),closed,major,duplicate,enhancement,daniel-weck,2009-05-05T10:43:29Z,2010-02-27T15:42:57Z,daniel-weck
+,63,selected audio chunk should display its duration,closed,critical,fixed,enhancement,daniel-weck,2009-05-05T10:45:21Z,2010-02-27T15:42:57Z,daniel-weck
+,64,display element name in navigation tree view (optional prefix),closed,minor,fixed,defect,daniel-weck,2009-05-05T10:51:53Z,2010-02-27T15:42:57Z,daniel-weck
+,66,add shortcuts (and commands) to bring keyboard focus to each view,closed,critical,fixed,enhancement,daniel-weck,2009-05-05T11:23:55Z,2010-02-27T15:42:57Z,daniel-weck
+,67,"modify TaskDialog to use system colors (not white background, etc.)",closed,minor,invalid,defect,daniel-weck,2009-05-05T11:28:51Z,2010-02-27T15:42:57Z,daniel-weck
+,70,"Fix the Tango ""minus"" icon image (vector graphics, actually)",closed,minor,fixed,defect,daniel-weck,2009-05-05T11:41:23Z,2010-02-27T15:42:57Z,daniel-weck
+,71,"structure breadcrumb buttons have borders in XP style, not in classic style",closed,minor,fixed,enhancement,daniel-weck,2009-05-05T13:07:49Z,2010-02-27T15:42:57Z,daniel-weck
+,74,alternative text renderer/editor to FlowDocument,closed,minor,duplicate,enhancement,daniel-weck,2009-05-06T21:37:09Z,2010-02-27T15:42:57Z,daniel-weck
+,76,UI combo box for selecting audio device,closed,critical,fixed,enhancement,daniel-weck,2009-05-08T07:39:49Z,2010-02-27T15:42:57Z,daniel-weck
+,79,implement the save/save as XUK command,closed,critical,fixed,task,daniel-weck,2009-05-10T07:38:29Z,2010-02-27T15:42:57Z,daniel-weck
+,80,implement accessible selection method (commands + shortcuts),closed,critical,fixed,enhancement,daniel-weck,2009-05-10T07:40:27Z,2010-02-27T15:42:57Z,daniel-weck
+,82,add silence removal (end/begin trimming),closed,minor,invalid,enhancement,daniel-weck,2009-05-10T07:45:12Z,2010-02-27T15:42:57Z,daniel-weck
+,83,improve performance of the time label refresh,closed,major,fixed,enhancement,daniel-weck,2009-05-10T13:19:43Z,2010-02-27T15:42:57Z,daniel-weck
+,84,apply scaletranform zoom/magnification to dialogs as well as main UI,closed,minor,fixed,enhancement,daniel-weck,2009-05-12T17:05:37Z,2010-02-27T15:42:57Z,daniel-weck
+,88,add expander to button toolbars for when magnifying,closed,minor,duplicate,defect,daniel-weck,2009-05-16T08:22:32Z,2010-02-27T15:42:57Z,daniel-weck
+,89,"add ""details"" button with collapsible pane to the popup dialog helper class",closed,minor,fixed,enhancement,daniel-weck,2009-05-16T08:40:39Z,2010-02-27T15:42:57Z,daniel-weck
+,90,fix clipping issue on image icons (rich command auto magnification cache update),closed,trivial,fixed,enhancement,daniel-weck,2009-05-16T08:50:39Z,2010-02-27T15:42:57Z,daniel-weck
+,92,wrong Tobi.log path is shown in exception popup window,closed,major,fixed,defect,daniel-weck,2009-05-20T16:30:50Z,2010-02-27T15:42:57Z,daniel-weck
+,94,move phrase navigation commands (and buttons) outside of waveform view,closed,critical,fixed,defect,daniel-weck,2009-05-20T17:10:59Z,2010-02-27T15:42:57Z,daniel-weck
+,95,breadcrumb buttons: dark background color makes dark text unreadable,closed,trivial,fixed,enhancement,daniel-weck,2009-05-21T13:29:39Z,2010-02-27T15:42:57Z,daniel-weck
+,97,"Player.Pause() actually closes the stream, which forces a time-consuming re-opening each time we restart playback",closed,major,fixed,enhancement,daniel-weck,2009-06-24T00:08:25Z,2010-02-27T15:42:57Z,daniel-weck
+,98,select-all audio chunk (not entire waveform),closed,major,fixed,enhancement,daniel-weck,2009-06-24T00:26:29Z,2010-02-27T15:42:57Z,daniel-weck
+,100,metadata editor: cleanup user interface,closed,minor,fixed,enhancement,marisa-demeglio,2009-07-09T12:38:25Z,2010-02-27T15:42:57Z,daniel-weck
+,101,metadata editor: wire-up commands for undo-redo purposes,closed,major,fixed,enhancement,marisa-demeglio,2009-07-09T12:39:00Z,2010-02-27T15:42:57Z,daniel-weck
+,102,"TOC: prepend section depth in tree node label, with visual icon/color code",closed,minor,duplicate,enhancement,daniel-weck,2009-07-09T12:42:14Z,2010-02-27T15:42:57Z,daniel-weck
+,103,"TOC: prepend section depth in tree node label, with visual icon/color code",closed,minor,fixed,enhancement,daniel-weck,2009-07-09T12:42:16Z,2010-02-27T15:42:57Z,daniel-weck
+,104,add audio cues to progress dialogs,closed,minor,fixed,enhancement,daniel-weck,2009-07-09T19:54:47Z,2010-02-27T15:42:57Z,daniel-weck
+,105,"When undoing/redoing, restore selection",closed,major,fixed,enhancement,daniel-weck,2009-07-12T17:56:18Z,2010-02-27T15:42:57Z,daniel-weck
+,108,metadata editor: non-repeatable fields do not appear as the default in the combo selection,closed,major,fixed,defect,marisa-demeglio,2009-07-13T03:47:53Z,2010-02-27T15:42:57Z,marisa-demeglio
+,109,metadata editor: name template not refreshed when property changes,closed,major,invalid,defect,marisa-demeglio,2009-07-13T03:52:51Z,2010-02-27T15:42:57Z,marisa-demeglio
+,110,implement state restoration (playhead and selection) after async ReloadWaveForm,closed,major,fixed,enhancement,daniel-weck,2009-07-13T22:52:00Z,2010-02-27T15:42:57Z,daniel-weck
+,111,extract media assets from Tobi.Infrastructure.dll into a separate DLL assembly,closed,minor,fixed,enhancement,daniel-weck,2009-07-17T11:13:45Z,2010-02-27T15:42:57Z,daniel-weck
+,114,pressing TAB in the flow document viewer locks UI,closed,major,worksforme,defect,daniel-weck,2009-07-31T14:51:01Z,2010-02-27T15:42:57Z,daniel-weck
+,118,Audio BlockAlign / FrameSize alignment for selection tool and playback head,closed,minor,fixed,enhancement,daniel-weck,2009-08-17T22:00:09Z,2010-02-27T15:42:57Z,daniel-weck
+,120,small selections produce erratic playback (playhead position),closed,major,fixed,defect,,2009-08-19T20:50:23Z,2010-02-27T15:42:57Z,daniel-weck
+,125,"Prepend ""Tobi"" to dialog boxes",closed,major,fixed,enhancement,daniel-weck,2009-09-06T17:26:45Z,2010-02-27T15:42:57Z,daniel-weck
+,115,Metadata Pane View: more document types,closed,major,invalid,enhancement,marisa-demeglio,2009-08-16T05:04:58Z,2010-02-27T15:42:29Z,marisa-demeglio
